@@ -3,25 +3,52 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="google-site-verification" content="1G8PGnHM-mpUkJHOumZDLljUYkGLxdLj4vmrtZMmoRc" />
-    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
-    <link rel="canonical" href="https://dimlitgames.vercel.app" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dimlit Games | Indie Horror Game Studio in Alexandria, Egypt</title>
+    <meta name="description" content="Dimlit Games is an indie horror game studio in Alexandria, Egypt, creating atmospheric PS1-inspired worlds. Discover REMNANT, our first-person horror game." />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://dimlitgames.vercel.app" />
     <meta name="theme-color" content="#0f0f10" />
-    <link rel="apple-touch-icon" href="/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Dimlit Games" />
+    <meta property="og:title" content="Dimlit Games | Indie Horror Game Studio in Alexandria, Egypt" />
+    <meta property="og:description" content="Dimlit Games is an indie horror game studio in Alexandria, Egypt, creating atmospheric PS1-inspired worlds. Discover REMNANT, our first-person horror game." />
+    <meta property="og:url" content="https://dimlitgames.vercel.app" />
+    <meta property="og:image" content="https://dimlitgames.vercel.app/banner.webp" />
+    <meta property="og:image:alt" content="Dimlit Games banner artwork" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Dimlit Games | Indie Horror Game Studio in Alexandria, Egypt" />
+    <meta name="twitter:description" content="Dimlit Games is an indie horror game studio in Alexandria, Egypt, creating atmospheric PS1-inspired worlds. Discover REMNANT, our first-person horror game." />
+    <meta name="twitter:image" content="https://dimlitgames.vercel.app/banner.webp" />
+    <meta name="twitter:image:alt" content="Dimlit Games banner artwork" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet" />
-    <title>Dimlit Games</title>
-    <meta name="description" content="Dimlit Games is an independent game studio creating atmospheric, emotional, and strange worlds that stay with you." />
-    <meta property="og:title" content="Dimlit Games" />
-    <meta property="og:description" content="Creating strange worlds that stay with you." />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://dimlitgames.vercel.app" />
-    <meta property="og:image" content="/banner.webp" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Dimlit Games" />
-    <meta name="twitter:description" content="Creating strange worlds that stay with you." />
-    <meta name="twitter:image" content="/banner.webp" />
+    <!-- json-ld:homepage -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://dimlitgames.vercel.app/#organization",
+        "name": "Dimlit Games",
+        "url": "https://dimlitgames.vercel.app",
+        "logo": "https://dimlitgames.vercel.app/logo.webp",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Alexandria",
+          "addressCountry": "EG"
+        },
+        "sameAs": [
+          "https://github.com/dimlitgames",
+          "https://dimlitgames.itch.io",
+          "https://tiktok.com/@dimlitgames"
+        ]
+      }
+    </script>
+    <!-- /json-ld:homepage -->
     <script>
       (function() {
         var theme = localStorage.getItem('dimlit-theme');
@@ -34,6 +61,27 @@
   </head>
   <body>
     <div id="root"></div>
+    <!-- crawlable-fallback -->
+    <noscript>
+      <div>
+        <p><strong>Dimlit Games</strong></p>
+        <p>
+          Dimlit Games is an independent game studio in Alexandria, Egypt,
+          creating atmospheric, PS1-inspired horror and exploration games.
+          REMNANT is our upcoming first-person horror game.
+        </p>
+        <p>
+          <a href="https://dimlitgames.vercel.app/games/remnant">REMNANT game page</a>
+          &middot;
+          <a href="https://github.com/dimlitgames" rel="noopener noreferrer">GitHub</a>
+          &middot;
+          <a href="https://dimlitgames.itch.io" rel="noopener noreferrer">itch.io</a>
+          &middot;
+          <a href="https://tiktok.com/@dimlitgames" rel="noopener noreferrer">TikTok</a>
+        </p>
+      </div>
+    </noscript>
+    <!-- /crawlable-fallback -->
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

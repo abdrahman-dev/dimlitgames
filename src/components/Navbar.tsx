@@ -1,4 +1,5 @@
 import { useState, useCallback } from "react";
+import { useLocation, useNavigate } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { FiMenu, FiX } from "react-icons/fi";
 import { FaGithub } from "react-icons/fa";
@@ -19,14 +20,25 @@ export function Navbar({ theme, onToggleTheme }: NavbarProps) {
   const scrollY = useScrollPosition();
   const [mobileOpen, setMobileOpen] = useState(false);
   const isScrolled = scrollY > 50;
+  const location = useLocation();
+  const navigate = useNavigate();
 
-  const handleNavClick = useCallback((href: string) => {
-    setMobileOpen(false);
-    const el = document.querySelector(href);
-    if (el) {
-      el.scrollIntoView({ behavior: "smooth" });
-    }
-  }, []);
+  const handleNavClick = useCallback(
+    (href: string) => {
+      setMobileOpen(false);
+
+      if (location.pathname !== "/") {
+        navigate(`/${href}`);
+        return;
+      }
+
+      const el = document.querySelector(href);
+      if (el) {
+        el.scrollIntoView({ behavior: "smooth" });
+      }
+    },
+    [location.pathname, navigate],
+  );
 
   return (
     <header
@@ -38,8 +50,21 @@ export function Navbar({ theme, onToggleTheme }: NavbarProps) {
       )}
     >
       <nav className="max-w-7xl mx-auto flex items-center justify-between px-6 h-14 md:h-16" aria-label="Main navigation">
-        <a href="#hero" onClick={() => handleNavClick("#hero")} className="flex items-center gap-2">
-          <img src={logoSrc} alt="Dimlit Games" className="w-6 h-6 md:w-7 md:h-7 object-contain" />
+        <a
+          href={location.pathname === "/" ? "#hero" : "/#hero"}
+          onClick={(event) => {
+            event.preventDefault();
+            handleNavClick("#hero");
+          }}
+          className="flex items-center gap-2"
+        >
+          <img
+            src={logoSrc}
+            alt="Dimlit Games logo"
+            width={1254}
+            height={1254}
+            className="w-6 h-6 md:w-7 md:h-7 object-contain"
+          />
           <span className="font-title text-xs md:text-sm font-bold text-[var(--text)] hidden sm:inline">
             {site.name}
           </span>

@@ -15,9 +15,12 @@ export enum ProjectType {
 
 export interface Game {
   id: string;
+  slug?: string;
   title: string;
   description: string;
   cover: string;
+  coverWidth?: number;
+  coverHeight?: number;
   gallery: string[];
   status: GameStatus;
   genre: string;

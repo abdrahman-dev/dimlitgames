@@ -32,7 +32,9 @@ export function LoadingScreen({ onFinish }: LoadingScreenProps) {
         >
           <motion.img
             src={logoSrc}
-            alt="Dimlit Games"
+            alt="Dimlit Games logo"
+            width={1254}
+            height={1254}
             className="w-16 h-16 md:w-20 md:h-20 object-contain"
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}

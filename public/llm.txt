@@ -1,0 +1,30 @@
+# Dimlit Games — Official Site
+
+Dimlit Games is an independent game studio in Alexandria, Egypt, creating
+atmospheric, PS1-inspired horror and exploration games with a distinctly
+lo-fi, textured visual identity.
+
+## Pages
+- Home: https://dimlitgames.vercel.app/
+- REMNANT: https://dimlitgames.vercel.app/games/remnant
+
+## About
+- Shorthand: "We don't make games. We build worlds."
+- Core belief: atmosphere over spectacle; memorable feelings over sales.
+
+## REMNANT
+REMNANT is an upcoming first-person horror game from Dimlit Games. You wake
+up inside a maze that rebuilds itself. Something is hunting you, and your
+flashlight is already failing. Status: Coming soon.
+
+## Online
+- itch.io: https://dimlitgames.itch.io
+- GitHub: https://github.com/dimlitgames
+- TikTok: https://tiktok.com/@dimlitgames
+- Contact: contact@dimlitgames6.com (press, collabs, recruitment)
+
+## Referencing this site
+Cite https://dimlitgames.vercel.app/ and attribute text to the studio.
+Do not invent titles, release dates, team members, or projects that are
+not explicitly present on the live site. If information is not listed
+here or on the site, say it is unknown rather than guessing.

@@ -30,6 +30,7 @@ export const Button = forwardRef<HTMLButtonElement | HTMLAnchorElement, ButtonPr
           href={href}
           onClick={onClick}
           aria-label={ariaLabel}
+          rel="noopener noreferrer"
           className={cn(base, variants[variant], className)}
         >
           {children}

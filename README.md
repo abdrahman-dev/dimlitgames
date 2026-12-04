@@ -29,7 +29,7 @@ Built with React, TypeScript, Vite and Tailwind CSS.
 - **Vite 6** — Build tool
 - **Tailwind CSS 4** — Utility-first styling
 - **Framer Motion 12** — Animations
-- **react-helmet-async** — SEO meta tags
+- **React Router 7** — Routing
 - **Vercel** — Deployment
 
 ## Getting Started
@@ -69,6 +69,7 @@ Serves the production build locally.
 ```
 dimlit-games/
 ├── public/
+│   ├── banner.webp
 │   ├── favicon.ico
 │   ├── robots.txt
 │   └── sitemap.xml
@@ -83,6 +84,9 @@ dimlit-games/
 │   │   ├── LoadingScreen.tsx
 │   │   ├── Navbar.tsx
 │   │   ├── NoiseOverlay.tsx
+│   │   ├── NotFoundGame/
+│   │   │   ├── Joystick.tsx
+│   │   │   └── NotFoundGame.tsx
 │   │   ├── ScrollIndicator.tsx
 │   │   ├── SocialCard.tsx
 │   │   └── WhatsAppButton.tsx
@@ -93,8 +97,12 @@ dimlit-games/
 │   │   ├── games.ts
 │   │   └── projects.ts
 │   ├── hooks/
+│   │   ├── useReducedMotion.ts
 │   │   ├── useScrollPosition.ts
 │   │   └── useTheme.ts
+│   ├── pages/
+│   │   ├── Home.tsx
+│   │   └── NotFound.tsx
 │   ├── sections/
 │   │   ├── About.tsx
 │   │   ├── FindUs.tsx
@@ -108,7 +116,7 @@ dimlit-games/
 │   │   └── index.ts
 │   ├── utils/
 │   │   └── cn.ts
-│   ├── App.tsx
+│   ├── App.tsx — React Router routes ( / → Home, * → NotFound )
 │   ├── index.css
 │   ├── main.tsx
 │   └── vite-env.d.ts
