@@ -1,9 +1,12 @@
 import { useEffect, useRef } from "react";
 import type { CSSProperties } from "react";
 import { FiArrowDown, FiPlay } from "react-icons/fi";
+import { SiItchdotio } from "react-icons/si";
 import { useReducedMotion } from "../../hooks/useReducedMotion";
 import {
   remnantDescription,
+  remnantDevlogUrl,
+  remnantItchUrl,
   remnantPoster,
   remnantPosterHeight,
   remnantPosterWidth,
@@ -298,7 +301,7 @@ export function FlashlightHero({ onWatchTrailer }: FlashlightHeroProps) {
           {remnantDescription}
         </p>
 
-        <div className="mt-9 flex flex-col items-center gap-3 sm:flex-row">
+        <div className="mt-9 flex flex-col items-center gap-3 sm:flex-row sm:flex-wrap sm:justify-center">
           <button
             type="button"
             onClick={onWatchTrailer}
@@ -309,6 +312,16 @@ export function FlashlightHero({ onWatchTrailer }: FlashlightHeroProps) {
           </button>
 
           <a
+            href={remnantItchUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-11 items-center justify-center gap-2 border-2 border-[var(--rm-amber)] bg-[#08090a]/50 px-6 py-3 font-body text-sm font-medium uppercase tracking-[0.16em] text-[var(--rm-amber)] transition-colors duration-200 hover:bg-[var(--rm-amber)] hover:text-[#08090a] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--rm-amber)]"
+          >
+            <SiItchdotio className="h-4 w-4" aria-hidden="true" />
+            Follow on itch.io
+          </a>
+
+          <a
             href="#remnant-screenshots"
             className="inline-flex min-h-11 items-center justify-center gap-2 border-2 border-[var(--border)] bg-[#08090a]/50 px-6 py-3 font-body text-sm font-medium uppercase tracking-[0.16em] text-[var(--text)] transition-colors duration-200 hover:border-[var(--rm-amber)] hover:text-[var(--rm-amber)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--rm-amber)]"
           >
@@ -317,9 +330,18 @@ export function FlashlightHero({ onWatchTrailer }: FlashlightHeroProps) {
           </a>
         </div>
 
+        <a
+          href={remnantDevlogUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-5 inline-flex min-h-11 items-center justify-center font-body text-xs uppercase tracking-[0.24em] text-[var(--muted)] underline decoration-[var(--border)] underline-offset-4 transition-colors hover:text-[var(--rm-amber)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--rm-amber)]"
+        >
+          Read the devlog
+        </a>
+
         <p
           aria-hidden="true"
-          className="mt-10 hidden font-body text-[10px] uppercase tracking-[0.4em] text-[var(--muted)]/70 sm:block"
+          className="mt-8 hidden font-body text-[10px] uppercase tracking-[0.4em] text-[var(--muted)]/70 sm:block"
         >
           Move your light
         </p>

@@ -16,6 +16,8 @@ lo-fi, textured visual identity.
 REMNANT is an upcoming first-person horror game from Dimlit Games. You wake
 up inside a maze that rebuilds itself. Something is hunting you, and your
 flashlight is already failing. Status: Coming soon.
+- itch.io: https://dimlitgames.itch.io/remnant
+- Devlog: https://dimlitgames.itch.io/remnant/devlog
 
 ## Online
 - itch.io: https://dimlitgames.itch.io

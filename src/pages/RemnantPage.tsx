@@ -35,6 +35,7 @@ import { site } from "../config/site";
 import { fadeUp, staggerContainer } from "../config/theme";
 import {
   remnantFeatures,
+  remnantItchUrl,
   remnantPoster,
   remnantPosterHeight,
   remnantPosterWidth,
@@ -380,17 +381,15 @@ export function RemnantPage() {
             </p>
 
             <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
-              {site.itchUrl && (
-                <a
-                  href={site.itchUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex min-h-11 items-center gap-2 border-2 border-[var(--border)] px-5 py-2.5 font-body text-xs uppercase tracking-[0.2em] text-[var(--text)] transition-colors hover:border-[var(--accent)] hover:text-[var(--rm-amber)]"
-                >
-                  <SiItchdotio className="h-4 w-4" aria-hidden="true" />
-                  itch.io
-                </a>
-              )}
+              <a
+                href={remnantItchUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-11 items-center gap-2 border-2 border-[var(--border)] px-5 py-2.5 font-body text-xs uppercase tracking-[0.2em] text-[var(--text)] transition-colors hover:border-[var(--accent)] hover:text-[var(--rm-amber)]"
+              >
+                <SiItchdotio className="h-4 w-4" aria-hidden="true" />
+                Follow on itch.io
+              </a>
               <a
                 href={site.githubUrl}
                 target="_blank"

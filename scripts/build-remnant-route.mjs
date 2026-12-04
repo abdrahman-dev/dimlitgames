@@ -34,6 +34,7 @@ function readDataConstant(name) {
 const youtubeId = readDataConstant("remnantTrailerYoutubeId");
 const trailerUploadDate = readDataConstant("trailerUploadDate");
 const gameDescription = readDataConstant("remnantDescription");
+const gameItchUrl = readDataConstant("remnantItchUrl");
 
 const organization = {
   "@type": "Organization",
@@ -65,6 +66,7 @@ const gameJsonLd = {
       description: gameDescription,
       image: imageUrl,
       url: pageUrl,
+      sameAs: [gameItchUrl],
       publisher: { "@id": organizationId },
       author: { "@id": organizationId },
       trailer: { "@id": `${pageUrl}#trailer` },

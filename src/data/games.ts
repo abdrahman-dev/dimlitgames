@@ -3,6 +3,9 @@ import type { Game } from "../types";
 
 export const remnantTrailerYoutubeId = "nxccjpZO_uI";
 export const trailerUploadDate = "2026-12-04";
+export const remnantItchUrl = "https://dimlitgames.itch.io/remnant";
+export const remnantDevlogUrl =
+  "https://dimlitgames.itch.io/remnant/devlog";
 export const remnantTagline = "The maze remembers.";
 export const remnantStatus = "Coming soon";
 export const remnantDescription =
@@ -79,6 +82,7 @@ export const games: Game[] = [
     coverWidth: remnantPosterWidth,
     coverHeight: remnantPosterHeight,
     gallery: remnantScreenshots.map((screenshot) => screenshot.src),
+    itchUrl: remnantItchUrl,
     status: GameStatus.ComingSoon,
     genre: "First-Person Horror",
     featured: true,
