@@ -14,7 +14,7 @@ const pageUrl = `${siteUrl}/games/remnant`;
 const organizationId = `${siteUrl}/#organization`;
 const title = "REMNANT — Dimlit Games";
 const description =
-  "REMNANT is a first-person horror game from Dimlit Games in Alexandria, Egypt. You wake up inside a maze that rebuilds itself. Something is hunting you.";
+  "REMNANT is a first-person horror game from Dimlit Games in Alexandria, Egypt. You wake up inside a maze that rebuilds itself. Something is hunting you. Out now for Windows, free on itch.io.";
 const imageUrl = `${siteUrl}/remnant/remnant-og.jpg`;
 const imageAlt = "REMNANT — game screenshot";
 
@@ -35,6 +35,7 @@ const youtubeId = readDataConstant("remnantTrailerYoutubeId");
 const trailerUploadDate = readDataConstant("trailerUploadDate");
 const gameDescription = readDataConstant("remnantDescription");
 const gameItchUrl = readDataConstant("remnantItchUrl");
+const launchDevlogUrl = readDataConstant("launchDevlogUrl");
 
 const organization = {
   "@type": "Organization",
@@ -67,6 +68,14 @@ const gameJsonLd = {
       image: imageUrl,
       url: pageUrl,
       sameAs: [gameItchUrl],
+      gamePlatform: "Windows",
+      offers: {
+        "@type": "Offer",
+        price: "0",
+        priceCurrency: "USD",
+        availability: "https://schema.org/InStock",
+        url: gameItchUrl,
+      },
       publisher: { "@id": organizationId },
       author: { "@id": organizationId },
       trailer: { "@id": `${pageUrl}#trailer` },
@@ -93,7 +102,7 @@ ${JSON.stringify(gameJsonLd, null, 2)}
 const gameNoscript = `<!-- crawlable-fallback -->
     <noscript>
       <div>
-        <p><strong>REMNANT</strong> — a first-person horror game from Dimlit Games, coming soon.</p>
+        <p><strong>REMNANT</strong> — a first-person horror game from Dimlit Games. Out now for Windows, free on itch.io.</p>
         <p>
           You wake up inside a maze that rebuilds itself. Something is hunting
           you, and your flashlight is already failing.
@@ -102,6 +111,10 @@ const gameNoscript = `<!-- crawlable-fallback -->
           <a href="https://dimlitgames.vercel.app/">Dimlit Games</a>
           &middot;
           <a href="https://dimlitgames.vercel.app/games/remnant">REMNANT game page</a>
+          &middot;
+          <a href="${gameItchUrl}" rel="noopener noreferrer">Play REMNANT on itch.io</a>
+          &middot;
+          <a href="${launchDevlogUrl}" rel="noopener noreferrer">REMNANT launch post</a>
           &middot;
           <a href="https://github.com/dimlitgames" rel="noopener noreferrer">GitHub</a>
           &middot;

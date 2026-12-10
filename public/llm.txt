@@ -13,10 +13,11 @@ lo-fi, textured visual identity.
 - Core belief: atmosphere over spectacle; memorable feelings over sales.
 
 ## REMNANT
-REMNANT is an upcoming first-person horror game from Dimlit Games. You wake
-up inside a maze that rebuilds itself. Something is hunting you, and your
-flashlight is already failing. Status: Coming soon.
+REMNANT is a first-person horror game from Dimlit Games, out now for Windows
+and free on itch.io. You wake up inside a maze that rebuilds itself. Something
+is hunting you, and your flashlight is already failing.
 - itch.io: https://dimlitgames.itch.io/remnant
+- Launch post: https://dimlitgames.itch.io/remnant/devlog/1848129/remnant-is-out-now
 - Devlog: https://dimlitgames.itch.io/remnant/devlog
 
 ## Online

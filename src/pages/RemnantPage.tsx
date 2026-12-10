@@ -34,6 +34,7 @@ import { useReducedMotion } from "../hooks/useReducedMotion";
 import { site } from "../config/site";
 import { fadeUp, staggerContainer } from "../config/theme";
 import {
+  launchDevlogUrl,
   remnantFeatures,
   remnantItchUrl,
   remnantPoster,
@@ -388,7 +389,15 @@ export function RemnantPage() {
                 className="inline-flex min-h-11 items-center gap-2 border-2 border-[var(--border)] px-5 py-2.5 font-body text-xs uppercase tracking-[0.2em] text-[var(--text)] transition-colors hover:border-[var(--accent)] hover:text-[var(--rm-amber)]"
               >
                 <SiItchdotio className="h-4 w-4" aria-hidden="true" />
-                Follow on itch.io
+                Play on itch.io
+              </a>
+              <a
+                href={launchDevlogUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-11 items-center gap-2 border-2 border-[var(--border)] px-5 py-2.5 font-body text-xs uppercase tracking-[0.2em] text-[var(--text)] transition-colors hover:border-[var(--accent)] hover:text-[var(--rm-amber)]"
+              >
+                Read the launch post
               </a>
               <a
                 href={site.githubUrl}

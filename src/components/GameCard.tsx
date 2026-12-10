@@ -14,7 +14,7 @@ interface GameCardProps {
 }
 
 const statusLabel: Record<GameStatus, string> = {
-  [GameStatus.Released]: "Released",
+  [GameStatus.Released]: "Out now",
   [GameStatus.InDevelopment]: "In Development",
   [GameStatus.ComingSoon]: "Coming Soon",
 };

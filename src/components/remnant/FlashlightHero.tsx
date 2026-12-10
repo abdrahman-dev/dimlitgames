@@ -4,8 +4,8 @@ import { FiArrowDown, FiPlay } from "react-icons/fi";
 import { SiItchdotio } from "react-icons/si";
 import { useReducedMotion } from "../../hooks/useReducedMotion";
 import {
+  launchDevlogUrl,
   remnantDescription,
-  remnantDevlogUrl,
   remnantItchUrl,
   remnantPoster,
   remnantPosterHeight,
@@ -297,6 +297,10 @@ export function FlashlightHero({ onWatchTrailer }: FlashlightHeroProps) {
           </span>
         </p>
 
+        <p className="mt-3 font-body text-xs uppercase tracking-[0.24em] text-[var(--rm-amber)]">
+          Free for Windows.
+        </p>
+
         <p className="mt-6 max-w-xl font-body text-sm leading-relaxed text-[var(--muted)] md:text-base">
           {remnantDescription}
         </p>
@@ -318,7 +322,7 @@ export function FlashlightHero({ onWatchTrailer }: FlashlightHeroProps) {
             className="inline-flex min-h-11 items-center justify-center gap-2 border-2 border-[var(--rm-amber)] bg-[#08090a]/50 px-6 py-3 font-body text-sm font-medium uppercase tracking-[0.16em] text-[var(--rm-amber)] transition-colors duration-200 hover:bg-[var(--rm-amber)] hover:text-[#08090a] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--rm-amber)]"
           >
             <SiItchdotio className="h-4 w-4" aria-hidden="true" />
-            Follow on itch.io
+            Play on itch.io
           </a>
 
           <a
@@ -331,12 +335,12 @@ export function FlashlightHero({ onWatchTrailer }: FlashlightHeroProps) {
         </div>
 
         <a
-          href={remnantDevlogUrl}
+          href={launchDevlogUrl}
           target="_blank"
           rel="noopener noreferrer"
           className="mt-5 inline-flex min-h-11 items-center justify-center font-body text-xs uppercase tracking-[0.24em] text-[var(--muted)] underline decoration-[var(--border)] underline-offset-4 transition-colors hover:text-[var(--rm-amber)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--rm-amber)]"
         >
-          Read the devlog
+          Read the launch post
         </a>
 
         <p

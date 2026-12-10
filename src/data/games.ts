@@ -6,8 +6,9 @@ export const trailerUploadDate = "2026-12-04";
 export const remnantItchUrl = "https://dimlitgames.itch.io/remnant";
 export const remnantDevlogUrl =
   "https://dimlitgames.itch.io/remnant/devlog";
+export const launchDevlogUrl = "https://dimlitgames.itch.io/remnant/devlog/1848129/remnant-is-out-now";
 export const remnantTagline = "The maze remembers.";
-export const remnantStatus = "Coming soon";
+export const remnantStatus = "Out now";
 export const remnantDescription =
   "A first-person horror game. You wake up inside a maze that rebuilds itself. Something is hunting you, and your flashlight is already failing.";
 
@@ -83,7 +84,7 @@ export const games: Game[] = [
     coverHeight: remnantPosterHeight,
     gallery: remnantScreenshots.map((screenshot) => screenshot.src),
     itchUrl: remnantItchUrl,
-    status: GameStatus.ComingSoon,
+    status: GameStatus.Released,
     genre: "First-Person Horror",
     featured: true,
   },
