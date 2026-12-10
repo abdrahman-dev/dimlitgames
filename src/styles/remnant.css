@@ -285,17 +285,6 @@
   animation-play-state: paused;
 }
 
-/* Keep the fixed sound control clear of the footer content. */
-.remnant-page footer {
-  padding-bottom: 4.5rem;
-}
-
-@media (min-width: 768px) {
-  .remnant-page footer {
-    padding-bottom: 4rem;
-  }
-}
-
 /* ------------------------------------------------------------ overlays ---- */
 
 .remnant-atmosphere {
@@ -751,13 +740,11 @@
 /* --------------------------------------------------------------- sound ---- */
 
 .remnant-sound {
-  position: fixed;
-  bottom: 1.25rem;
-  left: 1.25rem;
-  z-index: 60;
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 0.5rem;
+  min-height: 2.75rem;
   border: 2px solid var(--border);
   background: rgba(8, 9, 10, 0.92);
   padding: 0.55rem 0.8rem;

@@ -419,6 +419,7 @@ export function RemnantPage() {
                   TikTok
                 </a>
               )}
+              <AmbientSound />
             </div>
 
             <Link
@@ -435,8 +436,6 @@ export function RemnantPage() {
       <div className="relative z-10">
         <Footer />
       </div>
-
-      <AmbientSound />
 
       <AnimatePresence>
         {lightboxIndex !== null && activeScreenshot && (
